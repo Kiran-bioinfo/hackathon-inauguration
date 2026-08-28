@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleropath-Connect Inauguration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="stage-container">
+        <!-- Projector Screen (Background) -->
+        <div class="projector-screen">
+            <div class="content-wrapper" id="welcomeContent">
+                <div class="top-logos">
+                    <img src="src/gfg-logo.png" alt="GFG Logo" class="top-logo">
+                    <img src="src/AP-Logo.png" alt="Aleropath Logo" class="top-logo">
+                    <img src="src/MU-logo.png" alt="Marwadi University Logo" class="top-logo">
+                </div>
+                <h1 class="welcome-text">
+                    <span class="text-white">ALEROPATH</span><span class="text-blue">CONNECT</span>
+                </h1>
+                <p class="subtext">Inauguration 2026</p>
+            </div>
+        </div>
+
+        <!-- Theater Curtains -->
+        <div class="curtain curtain-left" id="curtainLeft"></div>
+        <div class="curtain curtain-right" id="curtainRight"></div>
+        <div class="curtain-top"></div> <!-- Top valance -->
+
+        <!-- Entry Overlay -->
+        <div class="entry-overlay" id="entryOverlay">
+            <button class="entry-button" id="entryBtn">
+                <img src="src/enter.jpeg" alt="Enter" class="entry-btn-logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\' viewBox=\'0 0 100 100\'><circle cx=\'50\' cy=\'50\' r=\'40\' stroke=\'white\' stroke-width=\'4\' fill=\'none\'/><polygon points=\'40,30 40,70 70,50\' fill=\'white\'/></svg>'">
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
